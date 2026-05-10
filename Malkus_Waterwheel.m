@@ -1,3 +1,15 @@
+%The Malkus Waterwheel Simulation
+%Tate Duensing - Durham Academy ADV Physics
+%Notes are at the top for equations
+%Notes are from https://youtu.be/HljJv7Hf6Zo, https://youtu.be/U-bWDtbB4qY, and https://www.birmingham.ac.uk/Documents/college-eps/chemical/Weblab/LorenzWheel.pdf
+%Code is further below
+
+
+
+
+
+
+
 %Lorenz equations as follows
     %dx/dt = sigma(y-x)
     %dy/dt = x(rho-z)-y
