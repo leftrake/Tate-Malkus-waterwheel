@@ -148,7 +148,7 @@ I0 = 1.0; %initial moment of inertia (kg*m^2)
 alpha = 0.5; %axle friction
 phi = 90*(pi/180); %tilt angle in degrees from radians
 h = 0.01; %time step (s)
-T = 400; %total simualation time (s)
+T = 400; %total simulation time (s)
 omega0 = 0.51; %initial angualr velocity (rad/s)
 x0 = 0.60407; %initial x position of center of mass
 y0 = 1.0; %initial y position of center of mass
@@ -269,7 +269,7 @@ figure;
 plot(t, angle, 'b-', t2, angle2, 'r-', t3, angle3, 'g-');
 xlabel('Time (s)'); ylabel('Total Angle (rad)');
 title('Chaos - Small Differences in Initial Conditions');
-legend('original', 'changed by 0.001','changed by another 0.001');
+legend('inital_omega = 0.51', 'omega_0 = 0.511','omega_0 = 0.512');
 grid on;
 
 %Plot 7: center of mass movement over time with tracing
